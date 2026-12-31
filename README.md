@@ -42,14 +42,18 @@ PDFs and supplementary files must be placed in the root folder of this GitHub re
 
 - Paper PDFs must have filenames corresponding to their BibTeX entry identifiers (e.g., `reid25a.pdf`)
 - Supplementary files must begin with the same ID plus `-supp` suffix (e.g., `reid25a-supp.pdf`)
+- Each paper PDF and each supplementary file must be no larger than 20MB. Please tell authors this in your camera-ready instructions; large PDFs can usually be reduced by compressing or downsampling their images. `pmlint` treats larger files as an error from 1 January 2027
 - For software links, add a `software` field to the BibTeX entry with the URL
 - For video links, add a `video` field to the BibTeX entry with the URL
 
 ### Permission Forms
 
-Each author must sign a permission form. The forms should be:
+One signed permission form is needed for each paper. The author who signs does so on behalf of all the authors. The forms should be:
 - Named according to the paper ID with `Permission` suffix (e.g., `reid25aPermission.pdf`)
-- Placed in a separate directory called `vXpermissions` (e.g., `v283permissions`).
+- Collected in a single zip file called `vXXXpermissions.zip` (e.g., `v283permissions.zip`)
+- Uploaded using the private upload link the series editors sent you when your repository was ready (no account needed). If you do not have the link, ask for it at proceedings@mlr.press. Please do not post the link publicly.
+
+**Do not add the signed forms to this repository, your fork or your pull request.** These are public, and the forms contain signatures and contact details.
 
 ## Sectioned Proceedings (Optional)
 
